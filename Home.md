@@ -1,6 +1,4 @@
-# Project Documents
-
-## Latest Infromation
+## Documents
 
 These documents are written in Japanese.
 
