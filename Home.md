@@ -27,7 +27,7 @@ Xcodeのエラーメッセージはこんな感じです:
 3. GeneralタブをクリックしてIdentityセクションにある``Team``の設定を *自分のチームID* に選択しなおします。
 4. Xcodeを再起動します。
 
-エラーメッセージのダイアログで``Fix Issue``を選択してしまった場合は、修復が完全ではないかもしれないのでXcodeを終了させてから``PlayOPC.xcodeproj/project.pbxproj``をエディタで開いて、``DevelopmentTeam``キーの値が自分のチームIDになっていなければ編集保存します。
+エラーメッセージのダイアログで``Fix Issue``を選択してしまった場合は、修復が完全ではないかもしれないのでXcodeを終了させてから``PlayOPC.xcodeproj/project.pbxproj``をエディタで開いて、``DevelopmentTeam``キーの値が自分のチームIDになっていなければ修正して保存します。
 
 念のため、自分専用のブランチ(例えばprivateブランチ)に切り替えておくと良いでしょう。
 
