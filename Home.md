@@ -22,12 +22,12 @@ Xcodeのエラーメッセージはこんな感じです:
 
 このエラーの対処方法は次のような手順で修正できる場合があります。
 
-1. エラーメッセージの``Fix Issue``では完全に修正されないので``Cancel``をクリックします。
+1. エラーメッセージの``Fix Issue``では完全に修正されないかもしれないので、手動で訂正するため``Cancel``をクリックします。
 2. Project NavigatorからPlayOPCをクリック、さらにTARGETSからPlayOPCをクリックして、プロジェクト設定を開きます。
 3. GeneralタブをクリックしてIdentityセクションにある``Team``の設定を *自分のチームID* に選択しなおします。
 4. Xcodeを再起動します。
 
-エラーメッセージのダイアログで``Fix Issue``を選択してしまった場合は、修復が完全ではないかもしれないのでXcodeを終了させてから``PlayOPC.xcodeproj/project.pbxproj``をエディタで開いて、``DevelopmentTeam``キーの値が自分のチームIDになっていなければ修正して保存します。
+エラーメッセージのダイアログで``Fix Issue``を選択してしまった場合はXcodeによる修復が完全ではないかもしれません。Xcodeの再起動後もなおビルドできない場合は、Xcodeを終了させてから``PlayOPC.xcodeproj/project.pbxproj``をエディタで開いて、``DevelopmentTeam``キーの値が自分のチームIDに修正し保存します。
 
 念のため、自分専用のブランチ(例えばprivateブランチ)に切り替えておくと良いでしょう。
 
