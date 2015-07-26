@@ -6,6 +6,16 @@ These documents are written in Japanese.
 * [Instruction Manual](https://github.com/ura14h/PlayOPC/blob/master/Documents/InstructionManual.md)
 * [Implementation Status](https://github.com/ura14h/PlayOPC/blob/master/Documents/ImplementationStatus.md)
 
+## Git! Git! Git!
+
+gitはこのプロジェクトで本格的に使い始めたばかりなので、gitとgithubのお作法を勉強しながら開発しています。
+
+ローカルリポジトリで少し弄ってはコミットしているものをそのままリモートプッシュしてしまっているので、
+修正単位が細かすぎるかもしれません。すいません、気づいているのでお察しください。
+クローンされてプルリクエストが来るようになったら襟を正したいと思います。
+
+ちゃんとしているバージョンを取得したい方は、App Storeにリリースするたびにタグを付けているのでそちらをご参照ください。
+
 ## Trouble Shooting
 
 ### Xcode cannot build the project. Xcode says 'Failed to code sign ...'
