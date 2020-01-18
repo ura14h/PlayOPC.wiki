@@ -6,15 +6,33 @@ These documents are written in Japanese.
 * [Instruction Manual](https://github.com/ura14h/PlayOPC/blob/master/Documents/InstructionManual.md)
 * [Implementation Status](https://github.com/ura14h/PlayOPC/blob/master/Documents/ImplementationStatus.md)
 
-## Git! Git! Git!
+## Camera Tips
 
-gitはこのプロジェクトで本格的に使い始めたばかりなので、gitとgithubのお作法を勉強しながら開発しています。
+### JP: AIR A01 のネットワーク設定を購入時の状態にリセットする方法
 
-ローカルリポジトリで少し弄ってはコミットしているものをそのままリモートにプッシュしてしまっているので、
-修正単位が細かすぎるかもしれません。すいません、気づいているのでお察しください。
-クローンされてプルリクエストが来るようになったら襟を正したいと思います。
+1. 電源をオフにします。
+2. マイクロSDカードを取り出します。
+3. レンズ取り外しレバーを引きっぱなしにします。
+4. シャッターボタンを押しっぱなしにします。
+5. 電源ボタンを一回押します。
+6. LEDインジゲーターが青く点灯しすぐに消灯します。
+7. 再び電源を入れます。
+8. ネットワークの設定が工場出荷の状態に復元されます。
 
-ちゃんとしているバージョンを取得したい方は、App Storeにリリースするたびにタグを付けているのでそちらをご参照ください。
+AIR-A01を工場出荷時のデフォルト設定にリセットすると、Bluetoothパスコードは「000000」になります。
+
+### EN: How to reset AIR A01 network settings to factory default settings
+
+1. Turn off the power.
+2. Remove the micro SD card.
+3. Pull and hold the lens release lever.
+4. Press and hold the shutter button.
+5. Press the power button once.
+6. The LED indicator will turn blue and turn off immediately.
+7. Turn on the power again.
+8. The network settings are restored to the factory default settings.
+
+If you reset the AIR-A01 to the factory default settings, the Bluetooth passcode will be "000000".
 
 ## Trouble Shooting
 
