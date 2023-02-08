@@ -19,7 +19,7 @@ These documents are written in Japanese.
 7. 再び電源を入れます。
 8. ネットワークの設定が工場出荷の状態に復元されます。
 
-AIR-A01を工場出荷時のデフォルト設定にリセットすると、Bluetoothパスコードは「000000」になります。
+AIR-A01を工場出荷時のデフォルト設定にリセットすると、Bluetoothパスコードは「使用しない」になります。
 
 ### EN: How to reset AIR A01 network settings to factory default settings
 
@@ -32,7 +32,7 @@ AIR-A01を工場出荷時のデフォルト設定にリセットすると、Blue
 7. Turn on the power again.
 8. The network settings are restored to the factory default settings.
 
-If you reset the AIR-A01 to the factory default settings, the Bluetooth passcode will be "000000".
+If you reset the AIR-A01 to the factory default settings, the Bluetooth passcode will be not used.
 
 ## Trouble Shooting
 
